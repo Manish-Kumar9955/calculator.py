@@ -1,0 +1,16 @@
+num1=float(input("enter your first number"))
+num2=float(input("enter your second number"))
+print("Addition:",1)
+print("substraction:",2)
+print("multiplication:",3)
+print("division:",4)
+print("power:",5)
+k=int(input("Give any number for the operators given:  "))
+if k==1: print(num1+num2)
+elif k==2: print(num1-num2)
+elif k==3 :print(num1*num2)
+elif k==4 :print(num1/num2)
+elif k==5 :print(num1**num2)
+else :print("invalid operator")
+
+
